@@ -1,7 +1,7 @@
 {
-  "version": "1.4.0",
-  "notes": "1.4.0：新增登录账号。手机端连接前先填登录邮箱和密码（默认 541009187@qq.com），电脑版被控端面板直接显示账号密码、可一键换密码；账号不对会被拒绝。反馈发送者名字统一显示为 OpenRemote Lite。",
+  "version": "1.5.0",
+  "notes": "1.5.0：打开就要登录邮箱账号（没账号在登录页点注册）。登录后是设备列表，像 UU 远程一样点一下就直连，不用填 IP 和连接码。账号服务器跑在自己那台电脑上，手机自动在局域网里找它。",
   "windows": "",
-  "android": "https://litter.catbox.moe/tkflsq.apk",
+  "android": "https://litter.catbox.moe/u30l6i.apk",
   "page": "https://gh-proxy.com/https://github.com/541009187-tech/OpenRemoteLite/releases"
 }
