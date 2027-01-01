@@ -1,0 +1,7 @@
+{
+  "version": "1.1.0",
+  "notes": "1.1.0：电脑版和安卓版都加了「检查更新」按钮；电脑版支持指针 60Hz 独立刷新、本地直接跟手。",
+  "windows": "https://github.com/541009187-tech/OpenRemoteLite/releases/download/v1.1.0/OpenRemoteLite.exe",
+  "android": "https://github.com/541009187-tech/OpenRemoteLite/releases/download/v1.1.0/OpenRemoteLite-android.apk",
+  "page": "https://github.com/541009187-tech/OpenRemoteLite/releases"
+}
