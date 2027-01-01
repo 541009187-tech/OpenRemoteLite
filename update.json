@@ -1,7 +1,7 @@
 {
  "version": "1.6.2",
- "notes": "1.6.2：不用再同一个 Wi-Fi！电脑登录后自动把自己的公网 IPv6 登记上公告板，手机在 4G/5G 或别人家 Wi-Fi 登录后，点设备就能直接连，不用输 IP、不用连接码。下载完自动安装，不跳浏览器。",
- "windows": "https://litter.catbox.moe/e8tbqi.zip",
+ "notes": "1.6.2：不用再同一个 Wi-Fi。电脑登录后自动把本机的公网 IPv6 登记到公告板，手机在 4G/5G、别人家 Wi-Fi 登录后，点设备直接连，不用输 IP、不用连接码。首页会实时显示「公网已通 240e:...」。下载完自动安装，不跳浏览器。",
+ "windows": "https://litter.catbox.moe/enfrf5.zip",
  "android": "https://litter.catbox.moe/hgdhqn.apk",
  "page": "https://gh-proxy.com/https://github.com/541009187-tech/OpenRemoteLite/releases"
 }
