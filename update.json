@@ -1,7 +1,7 @@
 {
-  "version": "1.1.0",
-  "notes": "1.1.0：电脑版和安卓版都加了「检查更新」按钮；电脑版支持指针 60Hz 独立刷新、本地直接跟手。",
-  "windows": "https://github.com/541009187-tech/OpenRemoteLite/releases/download/v1.1.0/OpenRemoteLite.exe",
-  "android": "https://github.com/541009187-tech/OpenRemoteLite/releases/download/v1.1.0/OpenRemoteLite-android.apk",
-  "page": "https://github.com/541009187-tech/OpenRemoteLite/releases"
+  "version": "1.3.0",
+  "notes": "1.3.0：手机版点「检查更新」自己上网查这里，发现新版直接下载安装，不需要电脑在线、也不用手动传文件。",
+  "windows": "",
+  "android": "https://litter.catbox.moe/xi74tw.apk",
+  "page": "https://gh-proxy.com/https://github.com/541009187-tech/OpenRemoteLite/releases"
 }
