@@ -1,7 +1,7 @@
 {
  "version": "1.6.1",
- "notes": "1.6.1：修「未检测到电脑」——电脑版登录后会自动开始共享并上报在线，不用再进被控端点「启动共享」，手机列表几秒内就能看到这台电脑；设备卡片不再显示连接码；安卓空列表给了三步自查提示。",
- "windows": "https://litter.catbox.moe/on47p3.zip",
+ "notes": "1.6.1：修「未检测到电脑」——电脑版登录后自动开始共享并上报在线（不用进被控端手动点启动），而且上报的是这台电脑的局域网 IP，手机点进去就能连；设备卡片不再显示连接码；安卓空列表有三步自查提示。",
+ "windows": "https://litter.catbox.moe/8nqull.zip",
  "android": "https://litter.catbox.moe/r3575c.apk",
  "page": "https://gh-proxy.com/https://github.com/541009187-tech/OpenRemoteLite/releases"
 }
