@@ -1,7 +1,7 @@
 {
- "version": "1.6.3",
- "notes": "1.6.3：修「要登录才能更新、要更新才能登录」的死循环——登录页就放了「检查更新（不用登录）」按钮，登录坏了也能直接下新版并装好。同时保留 1.6.2 的跨网络直连（不要求同一个 Wi-Fi）。",
- "windows": "https://litter.catbox.moe/ffnpqd.zip",
- "android": "https://litter.catbox.moe/c7er3l.apk",
+ "version": "1.6.4",
+ "notes": "1.6.4：电脑端防火墙已在本机自动放行（8080、45600-45603）。安卓报错不再说「同一个 Wi-Fi」，而是直接把试过的地址和原因写在屏幕上，方便定位是防火墙、IPv6 还是服务器没开。",
+ "windows": "https://litter.catbox.moe/kw8wd7.zip",
+ "android": "https://litter.catbox.moe/c3kk25.apk",
  "page": "https://gh-proxy.com/https://github.com/541009187-tech/OpenRemoteLite/releases"
 }
