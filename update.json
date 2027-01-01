@@ -1,7 +1,7 @@
 {
  "version": "1.6.4",
- "notes": "1.6.4：电脑端防火墙已在本机自动放行（8080、45600-45603）。安卓报错不再说「同一个 Wi-Fi」，而是直接把试过的地址和原因写在屏幕上，方便定位是防火墙、IPv6 还是服务器没开。",
- "windows": "https://litter.catbox.moe/kw8wd7.zip",
+ "notes": "1.6.4：电脑端防火墙已在本机自动放行（8080、45600-45603）。安卓报错不再说「同一个 Wi-Fi」，而是把试过的地址、失败原因直接写在屏幕上。更新通道主源改为 gh-proxy，不会再出现改了清单还提示已是最新。",
+ "windows": "https://litter.catbox.moe/rai2kc.zip",
  "android": "https://litter.catbox.moe/c3kk25.apk",
  "page": "https://gh-proxy.com/https://github.com/541009187-tech/OpenRemoteLite/releases"
 }
