@@ -1,7 +1,7 @@
 {
- "version": "1.6.4",
- "notes": "1.6.4：电脑端防火墙已在本机自动放行（8080、45600-45603）。安卓报错不再说「同一个 Wi-Fi」，而是把试过的地址、失败原因直接写在屏幕上。更新通道主源改为 gh-proxy，不会再出现改了清单还提示已是最新。",
- "windows": "https://litter.catbox.moe/rai2kc.zip",
- "android": "https://litter.catbox.moe/c3kk25.apk",
+ "version": "1.6.5",
+ "notes": "1.6.5：安卓登录页新增「网络自检」——一点就把手机有没有 IPv6、公告板里电脑的地址、每个地址通不通全打在屏幕上，连不上时不用猜。电脑端同步 1.6.5。",
+ "windows": "https://litter.catbox.moe/e4bbe0.zip",
+ "android": "https://litter.catbox.moe/6lavbx.apk",
  "page": "https://gh-proxy.com/https://github.com/541009187-tech/OpenRemoteLite/releases"
 }
