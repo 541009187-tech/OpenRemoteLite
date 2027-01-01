@@ -1,7 +1,7 @@
 {
-  "version": "1.5.0",
-  "notes": "1.5.0：打开就要登录邮箱账号（没账号在登录页点注册）。登录后是设备列表，像 UU 远程一样点一下就直连，不用填 IP 和连接码。账号服务器跑在自己那台电脑上，手机自动在局域网里找它。",
-  "windows": "",
-  "android": "https://litter.catbox.moe/u30l6i.apk",
-  "page": "https://gh-proxy.com/https://github.com/541009187-tech/OpenRemoteLite/releases"
+ "version": "1.6.0",
+ "notes": "1.6.0：登录页只要账号+密码（不再填服务器）；登录后直接是设备列表，点一下就连上，不用 IP 也不用连接码；主控端工具栏新增「传文件到远端」，安卓工具栏也有「传文件」；点「立即更新」在应用内直接下载，下完自动装好重启，不跳浏览器。",
+ "windows": "https://litter.catbox.moe/mlx04d.zip",
+ "android": "https://litter.catbox.moe/gaidkd.apk",
+ "page": "https://gh-proxy.com/https://github.com/541009187-tech/OpenRemoteLite/releases"
 }
