@@ -2,6 +2,6 @@
   "version": "1.4.0",
   "notes": "1.4.0：新增登录账号。手机端连接前先填登录邮箱和密码（默认 541009187@qq.com），电脑版被控端面板直接显示账号密码、可一键换密码；账号不对会被拒绝。反馈发送者名字统一显示为 OpenRemote Lite。",
   "windows": "",
-  "android": "https://litter.catbox.moe/5cwyrv.apk",
+  "android": "https://litter.catbox.moe/tkflsq.apk",
   "page": "https://gh-proxy.com/https://github.com/541009187-tech/OpenRemoteLite/releases"
 }
