@@ -1,7 +1,7 @@
 {
- "version": "1.6.6",
- "notes": "1.6.6：修「手机同时开着 Wi-Fi 和流量就连不上」——受限广播被光猫吐掉时，改成再发本网段广播，还不行就扫一遍本网段 1-254 的 8080 端口，总能找到电脑。自检多显示手机本机地址、广播找到谁、扫码找到谁。",
- "windows": "https://litter.catbox.moe/5giqdb.zip",
- "android": "https://litter.catbox.moe/zv51sh.apk",
+ "version": "1.6.7",
+ "notes": "修复了一些 bug",
+ "windows": "https://litter.catbox.moe/qjeov6.zip",
+ "android": "https://litter.catbox.moe/xxabbl.apk",
  "page": "https://gh-proxy.com/https://github.com/541009187-tech/OpenRemoteLite/releases"
 }
