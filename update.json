@@ -1,7 +1,7 @@
 {
- "version": "1.6.7",
+ "version": "1.6.9",
  "notes": "修复了一些 bug",
- "windows": "https://litter.catbox.moe/qjeov6.zip",
- "android": "https://litter.catbox.moe/xxabbl.apk",
+ "windows": "",
+ "android": "https://envs.sh/mPbQVoWK.apk",
  "page": "https://gh-proxy.com/https://github.com/541009187-tech/OpenRemoteLite/releases"
 }
