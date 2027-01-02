@@ -1,7 +1,7 @@
 {
- "version": "1.7.1",
- "notes": "修复了一些 bug；连接码统一",
- "windows": "",
- "android": "https://envs.sh/OXqXJdyX.apk",
+ "version": "1.7.2",
+ "notes": "修复更新替换时弹黑框、更新后不自动重启的问题",
+ "windows": "https://litter.catbox.moe/8waolg.zip",
+ "android": "https://litter.catbox.moe/zcof3h.apk",
  "page": "https://gh-proxy.com/https://github.com/541009187-tech/OpenRemoteLite/releases"
 }
