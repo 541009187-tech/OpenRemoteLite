@@ -1,7 +1,7 @@
 {
- "version": "1.7.0",
- "notes": "修复了一些 bug；登录页改竖屏，进远程桌面才自动横屏",
+ "version": "1.7.1",
+ "notes": "修复了一些 bug；连接码统一",
  "windows": "",
- "android": "https://envs.sh/aXQ2HNQq.apk",
+ "android": "https://envs.sh/OXqXJdyX.apk",
  "page": "https://gh-proxy.com/https://github.com/541009187-tech/OpenRemoteLite/releases"
 }
